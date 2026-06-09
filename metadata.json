@@ -1,0 +1,6 @@
+{
+  "name": "تماس‌گیر خودکار",
+  "description": "یک برنامه برای تماس خودکار و تکرار تماس هر یک دقیقه تا زمان پاسخ‌گویی با گزارش وضعیت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

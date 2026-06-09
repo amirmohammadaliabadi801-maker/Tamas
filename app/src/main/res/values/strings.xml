@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">تماس‌گیر خودکار</string>
+    <string name="app_title">تماس‌گیر خودکار متوالی</string>
+    <string name="phone_number_label">شماره تلفن مقصد</string>
+    <string name="phone_number_placeholder">مثال: 09123456789</string>
+    <string name="start_dialing">شروع تماس متوالی</string>
+    <string name="stop_dialing">توقف</string>
+    <string name="interval_label">فاصله زمانی بین تماس‌ها (دقیقه)</string>
+    <string name="unanswered">پاسخ داده نشده</string>
+    <string name="answered">پاسخ داده شد</string>
+    <string name="dialing">در حال تماس...</string>
+    <string name="active_call">تماس برقرار شد</string>
+    <string name="seconds_short">ثانیه</string>
+    <string name="history_title">تاریخچه تماس‌ها</string>
+    <string name="no_history">هنوز تماسی برقرار نشده است.</string>
+    <string name="permission_required_desc">برای کارکرد این برنامه، دسترسی به برقراری تماس، دسترسی به وضعیت تلفن (برای تشخیص پاسخگویی)، و گزارش تماس برای اندازه گیری زمان مکالمه مورد نیاز است.</string>
+    <string name="grant_permissions">اعطای دسترسی‌ها</string>
+    <string name="success_unanswered">ناموفق (عدم پاسخ)</string>
+    <string name="success_answered">موفق (پاسخ داده شد)</string>
+</resources>
